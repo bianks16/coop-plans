@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.coopingplans.Coopplans.planing</string>
+	</array>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>processing</string>
+		<string>remote-notification</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Coop Plans uses the camera so you can photograph the build site for your coop plan.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Coop Plans needs photo access so you can attach a site photo to your coop plan.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Coop Plans can save exported plan sketches to your photo library.</string>
+</dict>
+</plist>
